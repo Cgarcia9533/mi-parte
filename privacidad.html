@@ -7,7 +7,7 @@
 <style>
   :root{--paper:#1a1a17;--card:#23231f;--ink:#f4f2ec;--dim:#9a968a;--line:#3b3a34;--amber:#e3a21a;--green:#5fbe7e}
   @media (prefers-color-scheme: light){
-    :root{--paper:#fbfaf7;--card:#fff;--ink:#23231f;--dim:#7a776d;--line:#dedbd2}
+    :root{--paper:#fbfaf7;--card:#fff;--ink:#23231f;--dim:#6f6c63;--line:#dedbd2;--amber:#8a5a00;--green:#2f8f52}
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);
@@ -34,154 +34,171 @@
 
   <div class="eti">Mi Parte</div>
   <h1>Política de privacidad</h1>
-  <div class="sub">Última revisión: 31 de agosto de 2026 · versión 1.8.0</div>
+  <div class="sub">Última revisión: 7 de diciembre de 2026 · versión 2.12.0</div>
 
   <div class="clave">
-    <p><strong>Resumen en una línea:</strong> Mi Parte guarda todo dentro de tu
-    teléfono y no envía nada a ningún sitio. No hay cuenta, no hay servidor, no
-    hay publicidad y no hay estadísticas de uso.</p>
-    <p>Con una excepción que conviene leer: el <strong>dictado por voz</strong>,
-    si lo usas, lo hace la aplicación de voz de tu teléfono, y esa sí puede
-    mandar el audio a sus servidores. Está explicado más abajo.</p>
+    <p><strong>Resumen:</strong> Mi Parte guarda los datos en el dispositivo en el que se usa. No tiene
+    servidores propios, publicidad ni estadísticas de uso, y no exige crear ninguna cuenta.</p>
+    <p>Desde la versión 2.12.0 existe una <strong>sincronización con Google opcional</strong>, apagada
+    hasta que el usuario la activa: con ella, los datos se guardan también en una carpeta privada de la
+    aplicación dentro del Google Drive del propio usuario. Se explica más abajo, junto con el dictado por
+    voz, que depende del teléfono.</p>
   </div>
 
-  <h2>Quién responde de esto</h2>
-  <p>Mi Parte es una aplicación personal, hecha por un montador para llevar sus
-  propios partes de trabajo. No hay empresa detrás ni modelo de negocio.</p>
+  <h2>A qué se aplica</h2>
+  <p>A la aplicación Mi Parte para Android (<code>com.miparte.montajes</code>) y a su versión de navegador,
+  publicada en <a href="https://mi-parte.cgarcia95.workers.dev/">mi-parte.cgarcia95.workers.dev</a>.</p>
+
+  <h2>Responsable</h2>
+  <p>Mi Parte es una aplicación personal para llevar partes de trabajo en obra. No hay empresa detrás ni
+  modelo de negocio.</p>
   <p>Contacto: <a href="mailto:cgarcia95@outlook.es">cgarcia95@outlook.es</a></p>
 
   <h2>Qué datos se guardan</h2>
-  <p>Los que tú escribes en la aplicación:</p>
+  <p>Los que el usuario escribe en la aplicación:</p>
   <div class="tarj">
     <ul>
       <li>Obras: nombre, cliente, número de pedido, ubicación, contactos y notas.</li>
-      <li>Partes diarios: horario, trabajos, material, incidencias, EPIs, croquis y fotos.</li>
-      <li>Operarios de tu cuadrilla: nombre, categoría, empresa, teléfono, horas
-          extra, valoraciones y notas del día.</li>
-      <li>Agenda: citas, plazos de obra y tareas pendientes.</li>
-      <li>Ajustes: hora de los avisos, días marcados y preferencias de la pantalla.</li>
+      <li>Partes diarios: horario, trabajos, material, incidencias, EPI, croquis y fotos.</li>
+      <li>Operarios de la cuadrilla: nombre, categoría, empresa, teléfono, horas extra, valoraciones y
+          notas del día.</li>
+      <li>Agenda, notas y registro de horas: citas, plazos, listas, fichajes y apuntes.</li>
+      <li>Ajustes: hora de los avisos, aspecto, accesibilidad y preferencias de la pantalla.</li>
     </ul>
   </div>
 
   <h2>Dónde se guardan</h2>
-  <p>En el almacenamiento privado de la aplicación, dentro de tu teléfono. Ni la
-  aplicación ni quien la ha hecho pueden verlos.</p>
-  <p>Si desinstalas la aplicación sin sacar antes una copia, esos datos se
-  pierden y no hay forma de recuperarlos. No existe ninguna copia en ningún
-  otro sitio.</p>
+  <p>En Android, en el almacenamiento privado de la aplicación, dentro del teléfono. En la versión de
+  navegador, en el almacenamiento de ese navegador para esta página. El autor de la aplicación no tiene
+  acceso a ellos en ningún caso.</p>
+  <p>Los datos no se incluyen en la copia de seguridad automática de Android. Al cambiar de teléfono,
+  Android puede traspasarlos directamente de un dispositivo al otro.</p>
+  <p>Sin sincronización y sin una copia de seguridad guardada por el usuario, desinstalar la aplicación o
+  borrar los datos del navegador los elimina: no existe ninguna otra copia.</p>
 
-  <h2>Qué NO hace la aplicación</h2>
+  <h2>Sincronización con Google (opcional)</h2>
+  <p>Está apagada hasta que el usuario inicia sesión con una cuenta de Google en Ajustes ›
+  Sincronización con Google. Sirve para tener los mismos datos en varios dispositivos y en la versión de
+  navegador.</p>
   <div class="tarj">
     <ul>
-      <li>No crea ninguna cuenta ni pide registrarse.</li>
-      <li>No envía tus datos a ningún servidor, ni al del autor ni a terceros.</li>
-      <li>No lleva publicidad ni ningún componente de terceros.</li>
-      <li>No mide el uso, no hay analítica, ni telemetría, ni informes de errores.</li>
-      <li>No usa el GPS ni sabe dónde estás.</li>
-      <li>No lee tu agenda del teléfono, ni tus contactos, ni tus mensajes.</li>
-      <li>No lee tu galería de fotos. Solo escribe en ella las fotos que haces
-          desde la propia aplicación.</li>
+      <li><strong>Qué se envía:</strong> los datos de la lista anterior y, solo si se activa su
+          interruptor, las fotos.</li>
+      <li><strong>A dónde:</strong> a la carpeta de datos de la aplicación (<code>appDataFolder</code>) del
+          Google Drive de la cuenta conectada. Van cifrados en tránsito, directamente del dispositivo a
+          Google, sin pasar por ningún otro servidor.</li>
+      <li><strong>Qué permiso se pide:</strong> únicamente «ver, crear y eliminar sus propios datos de
+          configuración en Google Drive» (<code>drive.appdata</code>). La aplicación no puede ver los
+          demás archivos de Drive, ni el correo, ni los contactos, ni el calendario.</li>
+      <li><strong>Qué se conoce de la cuenta:</strong> la dirección de correo, para mostrar en Ajustes con
+          qué cuenta se sincroniza. Se guarda solo en el dispositivo.</li>
+      <li><strong>Para qué se usan:</strong> solo para la sincronización. No se ceden ni se venden a
+          terceros, no se usan para publicidad y ninguna persona los lee.</li>
     </ul>
   </div>
-  <p>La aplicación está construida de manera que cualquier petición a internet
-  que no sea a sus propios archivos queda bloqueada dentro del propio programa.
-  No es una promesa: es cómo está hecha.</p>
+  <p>El uso que hace Mi Parte de la información recibida de las API de Google cumple la
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario
+  de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+  <p><strong>Dejar de sincronizar y borrar.</strong> «Desconectar» detiene la sincronización en ese
+  dispositivo. En la versión de navegador, «Cerrar sesión en este navegador» borra además los datos de
+  ese navegador. Lo guardado en Google se elimina desde Google Drive › Configuración › Gestionar
+  aplicaciones › Mi Parte › Eliminar datos ocultos de la aplicación, y el permiso se retira desde
+  <a href="https://myaccount.google.com/permissions">la cuenta de Google</a>. A partir de ahí, Google
+  trata esos datos según sus propias condiciones.</p>
 
-  <h2>Qué sale del teléfono, y solo cuando tú lo mandas</h2>
-  <p>Hay cuatro cosas, y las cuatro las inicias tú:</p>
+  <h2>Versión de navegador</h2>
+  <p>La página se sirve desde Cloudflare, que, como cualquier alojamiento web, recibe la dirección IP y
+  los datos técnicos de cada petición para poder entregar los ficheros. La página no usa cookies de
+  seguimiento, analítica ni componentes de terceros, y solo se conecta a Google cuando hay una cuenta
+  conectada. En un ordenador compartido conviene cerrar la sesión al terminar.</p>
+
+  <h2>Qué no hace la aplicación</h2>
   <div class="tarj">
     <ul>
-      <li><strong>El PDF del parte y el resumen de obra.</strong> Al darles al
-          botón se abre el menú de compartir de Android y tú eliges a dónde va:
-          correo, WhatsApp, tu nube… Lo que pase después depende de esa
-          aplicación, no de Mi Parte.</li>
-      <li><strong>La copia de seguridad.</strong> Igual: se genera un fichero y
-          tú decides dónde lo guardas.</li>
-      <li><strong>El dictado por voz.</strong> Al pulsar el micrófono del
-          apartado de trabajos, Mi Parte le pide a tu teléfono que abra su
-          reconocedor de voz, y es ese programa —normalmente el de Google— el
-          que enciende el micrófono, escucha y devuelve el texto. Mi Parte no
-          graba, no guarda el audio y ni siquiera pide el permiso de micrófono:
-          puedes comprobarlo en la lista de permisos de la aplicación, no
-          aparece. Pero ese reconocedor, salvo que tu teléfono tenga el idioma
-          descargado para funcionar sin conexión, manda lo que dices a los
-          servidores de quien lo haya hecho, con sus propias condiciones. Si
-          eso no te vale, no uses el micrófono y escribe: la aplicación
-          funciona igual.</li>
-      <li><strong>Abrir una ubicación en el mapa.</strong> Al pulsar «IR», la
-          dirección de esa obra o cita se le pasa a la aplicación de mapas que
-          tengas puesta, para que la busque. Ese envío lo hace tu aplicación de
-          mapas con sus propias condiciones.</li>
+      <li>No exige registrarse: funciona completa sin ninguna cuenta.</li>
+      <li>No envía datos a servidores del autor, porque no existen.</li>
+      <li>No lleva publicidad ni mide el uso: sin analítica, telemetría ni informes de errores.</li>
+      <li>No usa el GPS ni conoce la ubicación del dispositivo.</li>
+      <li>No lee la agenda del teléfono, los contactos ni los mensajes.</li>
+      <li>No lee la galería. Solo guarda en ella las fotos hechas desde la aplicación y comprueba si esas
+          mismas fotos siguen allí.</li>
+    </ul>
+  </div>
+  <p>En Android, toda petición a internet distinta de los ficheros de la propia aplicación queda
+  bloqueada dentro del programa. Las peticiones a Google Drive solo se permiten con una cuenta
+  conectada.</p>
+
+  <h2>Qué sale del dispositivo por decisión del usuario</h2>
+  <div class="tarj">
+    <ul>
+      <li><strong>El PDF del parte, el resumen de obra y el registro de horas.</strong> Se comparten por
+          el menú de Android o se descargan en el navegador, al destino que se elija.</li>
+      <li><strong>La copia de seguridad.</strong> Se genera un fichero y el usuario decide dónde
+          guardarlo.</li>
+      <li><strong>El dictado por voz</strong> (solo en Android). Lo hace el reconocedor de voz del
+          teléfono, normalmente el de Google: es ese programa el que usa el micrófono y devuelve el
+          texto, y puede enviar el audio a sus servidores con sus propias condiciones. Mi Parte no graba
+          ni guarda audio y no solicita el permiso de micrófono.</li>
+      <li><strong>La lectura en voz alta</strong> (accesibilidad, solo en Android). La hace el motor de
+          voz instalado en el teléfono.</li>
+      <li><strong>Abrir una ubicación en el mapa.</strong> Al pulsar «IR», la dirección de la obra o de
+          la cita se pasa a la aplicación de mapas del dispositivo.</li>
     </ul>
   </div>
 
-  <h2>Las fotos</h2>
-  <p>Cuando haces una foto desde la aplicación o desde su widget:</p>
+  <h2>Fotos</h2>
   <ul>
-    <li>Una copia reducida entra en el parte, dentro de la aplicación.</li>
-    <li>La foto original, a tamaño completo, se guarda en la galería de tu
-        teléfono, en un álbum llamado <code>Mi Parte</code>, para que no se
-        pierda. Desde ahí la trata tu galería como cualquier otra foto tuya,
-        incluida la copia en la nube si la tienes activada.</li>
+    <li>Una copia reducida se guarda con el parte o con el día, dentro de la aplicación.</li>
+    <li>En Android, si la opción está activada, el original se guarda en la galería, en el álbum
+        <code>Mi Parte</code>, sin coordenadas. Desde ahí lo gestiona la galería del teléfono, incluida su
+        copia en la nube si está activada.</li>
+    <li>Con la sincronización de fotos activada, las copias de la aplicación se guardan también en la
+        carpeta privada de Google Drive. Puede limitarse a cuando hay wifi.</li>
   </ul>
 
   <h2>Datos de otras personas</h2>
-  <p>Esto conviene leerlo despacio, porque es lo único delicado de verdad que
-  hay aquí.</p>
-  <p>Si apuntas a los operarios de tu cuadrilla —su nombre, su empresa, su
-  teléfono, sus horas y sobre todo sus valoraciones y las notas del día— estás
-  guardando datos personales de terceros. La aplicación no los envía a ninguna
-  parte, pero eres tú quien decide qué escribe y con quién comparte después el
-  PDF.</p>
-  <p>Si usas la aplicación en un entorno profesional dentro de la Unión Europea,
-  es responsabilidad tuya cumplir con la normativa de protección de datos que te
-  aplique respecto a esas personas. Esta aplicación es una herramienta; no te
-  convierte en cumplidor ni en incumplidor por sí sola.</p>
+  <p>Los nombres, teléfonos, horas, valoraciones y notas de los operarios son datos personales de
+  terceros. La aplicación no los transmite a nadie más: el usuario decide qué registra, si los sincroniza
+  con su cuenta de Google y con quién comparte el PDF.</p>
+  <p>En un uso profesional dentro de la Unión Europea, corresponde al usuario cumplir la normativa de
+  protección de datos aplicable respecto a esas personas.</p>
 
-  <h2>Permisos que pide, y para qué</h2>
+  <h2>Permisos de Android</h2>
   <div class="tarj">
     <ul>
-      <li><strong>Notificaciones</strong> — para avisarte a la hora que tú fijes
-          si el parte del día no está cerrado.</li>
-      <li><strong>Alarmas exactas</strong> — para que ese aviso llegue a su hora
-          y no cuando el teléfono tenga a bien despertarse.</li>
-      <li><strong>Arranque del teléfono</strong> — para volver a poner esas
-          alarmas después de reiniciar.</li>
-      <li><strong>Cámara</strong> — solo se abre la cámara del sistema cuando tú
-          pulsas el botón de foto, sea en el paso 6 del parte, en la tarjeta de
-          «Foto rápida» del inicio o en el widget. La aplicación no accede a la
-          cámara por su cuenta.</li>
-      <li><strong>Ubicación</strong> — <strong>no se pide</strong>. Las fotos se
-          guardan sin coordenadas y la aplicación no sabe dónde estás.</li>
-      <li><strong>Micrófono</strong> — <strong>no se pide</strong>. El dictado
-          lo hace el reconocedor de voz del sistema, que graba con su propio
-          permiso. Mi Parte solo recibe el texto ya escrito.</li>
-      <li><strong>Ignorar el ahorro de batería</strong> — opcional, y solo si tú
-          lo concedes, para que los avisos no lleguen tarde.</li>
-      <li><strong>Acceso a internet</strong> — lo exige el componente sobre el
-          que está construida la aplicación, pero no se usa: todo lo que no sean
-          sus propios archivos está bloqueado.</li>
+      <li><strong>Notificaciones</strong>: avisos del parte, de las citas y de los recordatorios.</li>
+      <li><strong>Alarmas exactas</strong>: para que esos avisos lleguen a su hora.</li>
+      <li><strong>Arranque del teléfono</strong>: para reponer las alarmas tras reiniciar.</li>
+      <li><strong>Acceso a internet y estado de la red</strong>: solo para la sincronización con Google
+          y para saber si hay wifi antes de subir fotos. Sin cuenta conectada no se usan.</li>
+      <li><strong>Almacenamiento</strong> (solo en versiones antiguas de Android): guardar las fotos en
+          la galería.</li>
+      <li><strong>Cámara, ubicación y micrófono</strong>: no se solicitan. Las fotos se hacen con la
+          cámara del sistema cuando el usuario pulsa el botón.</li>
     </ul>
   </div>
+  <p>Las actualizaciones las ofrece y descarga Google Play con sus propios servicios.</p>
+
+  <h2>Conservación y derechos</h2>
+  <p>Los datos permanecen en el dispositivo y, si se activa, en la cuenta de Google del usuario, hasta
+  que este los borra. Como el autor no recibe ni almacena ningún dato, el acceso, la rectificación y la
+  supresión se ejercen directamente en la aplicación (Ajustes › Datos y copias) y en Google Drive, como se indica
+  arriba. Para cualquier consulta, el contacto es el indicado al principio.</p>
 
   <h2>Menores</h2>
-  <p>La aplicación es una herramienta de trabajo y no está dirigida a menores de
-  edad. No se recoge deliberadamente ningún dato de menores.</p>
+  <p>La aplicación es una herramienta de trabajo y no está dirigida a menores de edad.</p>
 
   <h2>Cambios en esta política</h2>
-  <p>Si algún día la aplicación empieza a hacer algo distinto —por ejemplo,
-  guardar copias en la nube— esta página se actualizará antes, y aquí arriba
-  constará la fecha del cambio.</p>
+  <p>Los cambios se publican en esta página, con su fecha arriba. La versión 2.12.0 añade la
+  sincronización opcional con Google y la versión de navegador.</p>
 
   <h2>Aviso</h2>
-  <p>Este texto describe lo que la aplicación hace, comprobado sobre su propio
-  código. No es un documento redactado por un abogado. Si vas a distribuir la
-  aplicación en algún sitio donde te exijan garantías legales concretas,
-  contrasta este texto con quien corresponda.</p>
+  <p>Este texto describe lo que la aplicación hace, comprobado sobre su código. No es un documento
+  redactado por un abogado.</p>
 
   <div class="pie">
-    Mi Parte · aplicación personal para partes de trabajo ·
-    <a href="./">volver a la aplicación</a>
+    Mi Parte · partes de trabajo en obra ·
+    <a href="https://mi-parte.cgarcia95.workers.dev/">versión de navegador</a>
   </div>
 
 </div>
