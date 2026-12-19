@@ -32,7 +32,7 @@
 <div class="caja">
 
   <h1>Política de privacidad de Mi Parte</h1>
-  <div class="sub">Última revisión: 7 de diciembre de 2026 · versión 2.12.0</div>
+  <div class="sub">Última revisión: 19 de diciembre de 2026 · versión 2.43.0</div>
 
   <div class="clave">
     <p><strong>Resumen:</strong> Mi Parte guarda los datos en el dispositivo en el que se usa. No tiene
@@ -60,7 +60,12 @@
       <li>Partes diarios: horario, trabajos, material, incidencias, EPI, croquis y fotos.</li>
       <li>Operarios de la cuadrilla: nombre, categoría, empresa, teléfono, horas extra, valoraciones y
           notas del día.</li>
-      <li>Agenda, notas y registro de horas: citas, plazos, listas, fichajes y apuntes.</li>
+      <li>Taller: piezas (pedido, modelo, tamaño, material, cantidad y los campos que añada el usuario),
+          trabajos hechos con sus horas e incidencias, pendientes, máquinas y su mantenimiento, y el nombre
+          de los archivos cortados.</li>
+      <li>Agenda, notas y registro de horas: citas, plazos, listas, departamentos, notas archivadas,
+          fichajes y apuntes.</li>
+      <li>Planificación del equipo: qué operario va a cada obra cada día, vacaciones, bajas y permisos.</li>
       <li>Ajustes: hora de los avisos, aspecto, accesibilidad y preferencias de la pantalla.</li>
     </ul>
   </div>
@@ -69,6 +74,14 @@
   <p>En Android, en el almacenamiento privado de la aplicación, dentro del teléfono. En la versión de
   navegador, en el almacenamiento de ese navegador para esta página. El autor de la aplicación no tiene
   acceso a ellos en ningún caso.</p>
+  <p><strong>Archivos del taller.</strong> Al arrastrar un archivo a la pantalla Taller, en la versión de
+  navegador, la aplicación toma solo su nombre. El archivo no se abre, no se copia y no se envía.</p>
+  <p><strong>Portapapeles.</strong> Los botones «Pegar» leen el texto copiado solo en el momento de pulsarlos, para
+  añadirlo a la lista correspondiente. «Copiar» deja en el portapapeles el texto elegido. La aplicación no lo
+  consulta en ningún otro momento.</p>
+  <p><strong>Tutorial.</strong> Las lecciones se practican en una copia de la aplicación con datos de ejemplo. Esa copia
+  no lee ni modifica los datos del usuario, no se sincroniza y se borra al cerrar el tutorial. En el dispositivo solo
+  queda apuntado qué lecciones se han completado.</p>
   <p>Los datos no se incluyen en la copia de seguridad automática de Android. Al cambiar de teléfono,
   Android puede traspasarlos directamente de un dispositivo al otro.</p>
   <p>Sin sincronización y sin una copia de seguridad guardada por el usuario, desinstalar la aplicación o
@@ -76,7 +89,7 @@
 
   <h2>Sincronización con Google (opcional)</h2>
   <p>Está apagada hasta que el usuario inicia sesión con una cuenta de Google en Ajustes ›
-  Sincronización con Google. Sirve para tener los mismos datos en varios dispositivos y en la versión de
+  Datos y sincronización. Sirve para tener los mismos datos en varios dispositivos y en la versión de
   navegador.</p>
   <div class="tarj">
     <ul>
@@ -97,7 +110,12 @@
   <p>El uso que hace Mi Parte de la información recibida de las API de Google cumple la
   <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario
   de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
-  <p><strong>Dejar de sincronizar y borrar.</strong> «Desconectar» detiene la sincronización en ese
+  <p><strong>Borrar datos.</strong> En Ajustes › Datos y sincronización › «Borrar datos…» se elige qué
+  borrar: notas, taller, partes, agenda, horas, obras y bases, o los ajustes. Con una cuenta conectada, en la
+  siguiente sincronización se borra también de la carpeta de la aplicación en Google Drive y de los demás
+  dispositivos conectados a esa cuenta; las fotos, si su sincronización está activada. No se puede deshacer:
+  la aplicación ofrece guardar una copia antes.</p>
+  <p><strong>Dejar de sincronizar.</strong> «Desconectar» detiene la sincronización en ese
   dispositivo. En la versión de navegador, «Cerrar sesión en este navegador» borra además los datos de
   ese navegador. Lo guardado en Google se elimina desde Google Drive › Configuración › Gestionar
   aplicaciones › Mi Parte › Eliminar datos ocultos de la aplicación, y el permiso se retira desde
@@ -129,8 +147,10 @@
   <h2>Qué sale del dispositivo por decisión del usuario</h2>
   <div class="tarj">
     <ul>
-      <li><strong>El PDF del parte, el resumen de obra y el registro de horas.</strong> Se comparten por
+      <li><strong>El PDF del parte, del día de taller, del resumen de obra, del registro de horas o de una nota.</strong> Se comparten por
           el menú de Android o se descargan en el navegador, al destino que se elija.</li>
+      <li><strong>Una cita exportada a otro calendario</strong> y las listas de Bases exportadas a Excel. Se
+          genera un fichero y el usuario elige su destino.</li>
       <li><strong>La copia de seguridad.</strong> Se genera un fichero y el usuario decide dónde
           guardarlo.</li>
       <li><strong>El dictado por voz</strong> (solo en Android). Lo hace el reconocedor de voz del
@@ -155,7 +175,7 @@
   </ul>
 
   <h2>Datos de otras personas</h2>
-  <p>Los nombres, teléfonos, horas, valoraciones y notas de los operarios son datos personales de
+  <p>Los nombres, teléfonos, horas, valoraciones, notas y planificación de los operarios son datos personales de
   terceros. La aplicación no los transmite a nadie más: el usuario decide qué registra, si los sincroniza
   con su cuenta de Google y con quién comparte el PDF.</p>
   <p>En un uso profesional dentro de la Unión Europea, corresponde al usuario cumplir la normativa de
@@ -171,6 +191,9 @@
           y para saber si hay wifi antes de subir fotos. Sin cuenta conectada no se usan.</li>
       <li><strong>Almacenamiento</strong> (solo en versiones antiguas de Android): guardar las fotos en
           la galería.</li>
+      <li><strong>Huella o bloqueo del teléfono</strong> (opcional, apagado de serie): si se activa el
+          bloqueo con huella, la ventana que la pide es la de Android. La aplicación no ve ni guarda la
+          huella: solo recibe si la comprobación ha salido bien o no.</li>
       <li><strong>Cámara, ubicación y micrófono</strong>: no se solicitan. Las fotos se hacen con la
           cámara del sistema cuando el usuario pulsa el botón.</li>
     </ul>
@@ -180,7 +203,7 @@
   <h2>Conservación y derechos</h2>
   <p>Los datos permanecen en el dispositivo y, si se activa, en la cuenta de Google del usuario, hasta
   que este los borra. Como el autor no recibe ni almacena ningún dato, el acceso, la rectificación y la
-  supresión se ejercen directamente en la aplicación (Ajustes › Datos y copias) y en Google Drive, como se indica
+  supresión se ejercen directamente en la aplicación (Ajustes › Datos y sincronización › «Borrar datos…») y en Google Drive, como se indica
   arriba. Para cualquier consulta, el contacto es el indicado al principio.</p>
 
   <h2>Menores</h2>
@@ -188,7 +211,9 @@
 
   <h2>Cambios en esta política</h2>
   <p>Los cambios se publican en esta página, con su fecha arriba. La versión 2.12.0 añade la
-  sincronización opcional con Google y la versión de navegador.</p>
+  sincronización opcional con Google y la versión de navegador. La versión 2.22.0 añade el bloqueo
+  opcional con huella; la 2.24.0, la planificación del equipo; la 2.32.0, el parte de taller; y la 2.41.0, el
+  borrado de datos por grupos.</p>
 
   <h2>Aviso</h2>
   <p>Este texto describe lo que la aplicación hace, comprobado sobre su código. No es un documento
